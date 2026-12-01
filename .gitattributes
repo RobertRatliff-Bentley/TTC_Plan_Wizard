@@ -1,0 +1,4 @@
+*.dat binary
+*.mvba binary
+*.pyd binary
+*.dll binary

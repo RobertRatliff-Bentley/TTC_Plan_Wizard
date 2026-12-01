@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.zip
+dist/
+package/TTC_Plan_Wizard/lib/*
+!package/TTC_Plan_Wizard/lib/LICENSE-*.txt

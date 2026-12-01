@@ -1,0 +1,20 @@
+THIRD-PARTY NOTICES - TTC Plan Wizard
+=====================================
+
+The lib folder contains unmodified files copied from the Python 3.12 runtime that
+ships with MicroStation / OpenRoads (Bentley PowerPlatform Python):
+
+  tkinter package, _tkinter.pyd   Python Software Foundation   PSF License v2
+                                  see lib\LICENSE-Python.txt
+  tcl86t.dll, tk86t.dll, lib\tcl  Tcl/Tk 8.6.15 - Regents of the University of
+                                  California, Sun Microsystems, Inc., Scriptics
+                                  Corporation, ActiveState Corporation and others.
+                                  BSD-style licence, see lib\LICENSE-TclTk.txt
+  zlib1.dll                       zlib - Jean-loup Gailly and Mark Adler
+                                  zlib licence, https://zlib.net/zlib_license.html
+
+These files are used only when the Python that ships with MicroStation / OpenRoads
+has no working tkinter. Bentley's own Python files are never modified.
+
+Sign art and figure layouts are drawn from the public-domain FHWA MUTCD
+(11th Edition) and the Virginia MUTCD / VDOT Work Area Protection Manual.
